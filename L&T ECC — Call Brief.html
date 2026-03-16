@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<!-- saved from url=(0235)file:///Users/alexandre/Library/Application%20Support/Claude/local-agent-mode-sessions/bbfca4ed-490d-4677-90d2-13b8d66fcd38/33ca9fad-6247-45a9-b5a7-32b51a1e9687/local_083fda1b-599b-4de2-ad65-2cf116cc3d96/outputs/LT_ECC_Intel_Brief.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L&amp;T ECC — Call Brief</title>
+<link href="./L&amp;T ECC — Call Brief_files/css2" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f8f7f4;
+    --card: #ffffff;
+    --dark: #1a1a1a;
+    --blue: #3385ff;
+    --blue-light: #eef4ff;
+    --red: #dc2626;
+    --red-light: #fef2f2;
+    --green: #15803d;
+    --green-light: #f0fdf4;
+    --amber: #d97706;
+    --amber-light: #fffbeb;
+    --gray: #6b7280;
+    --border: #e5e2dd;
+    --text: #1a1a1a;
+    --muted: #6b7280;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    font-size: 15px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem 4rem;
+  }
+
+  /* === HEADER === */
+  .header {
+    border-bottom: 2px solid var(--dark);
+    padding-bottom: 1rem;
+    margin-bottom: 2.5rem;
+  }
+  .header h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2rem;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+  }
+  .header-meta {
+    display: flex;
+    gap: 2rem;
+    margin-top: 0.5rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+  .header-meta strong { color: var(--text); }
+
+  /* === SECTION HEADINGS === */
+  h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.35rem;
+    font-weight: 400;
+    margin: 2.5rem 0 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--border);
+  }
+  h2 .num {
+    display: inline-block;
+    background: var(--dark);
+    color: #fff;
+    width: 1.6rem;
+    height: 1.6rem;
+    text-align: center;
+    line-height: 1.6rem;
+    border-radius: 50%;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-right: 0.5rem;
+    vertical-align: middle;
+  }
+
+  /* === GENERAL COMPONENTS === */
+  .snapshot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+  }
+  .snap-item { font-size: 0.9rem; }
+  .snap-label { color: var(--muted); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; }
+  .snap-val { font-weight: 500; margin-top: 0.15rem; }
+  .explainer { color: var(--muted); font-size: 0.8rem; font-style: italic; }
+  .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.75rem 0; }
+  .tag {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 100px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .tag-blue { background: var(--blue-light); color: var(--blue); }
+  .tag-green { background: var(--green-light); color: var(--green); }
+  .tag-amber { background: var(--amber-light); color: var(--amber); }
+  .tag-red { background: var(--red-light); color: var(--red); }
+  .verbatim {
+    border-left: 3px solid var(--blue);
+    padding: 0.4rem 0 0.4rem 1rem;
+    margin: 0.5rem 0;
+    color: var(--muted);
+    font-style: italic;
+    font-size: 0.85rem;
+  }
+  .verbatim strong { color: var(--text); font-style: normal; }
+
+  /* === WORKFLOW === */
+  .workflow-container {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2rem 1.5rem;
+    margin: 1rem 0 1.5rem;
+    overflow-x: auto;
+  }
+  .workflow-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    padding: 0.3rem 0.7rem;
+    border-radius: 4px;
+    display: inline-block;
+  }
+  .wf-current { background: var(--red-light); color: var(--red); }
+  .wf-target { background: var(--green-light); color: var(--green); }
+  .flow-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 0;
+    margin: 0.75rem 0;
+    flex-wrap: nowrap;
+  }
+  .flow-row .flow-arrow { margin-top: 1.2rem; }
+  .flow-box {
+    padding: 0.6rem 0.9rem;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.35;
+    white-space: normal;
+    min-width: 140px;
+    flex-shrink: 0;
+  }
+  .flow-box.data { background: #f0f0f0; border: 1px solid #d4d4d4; }
+  .flow-box.process { background: var(--blue-light); border: 1px solid #c5d9f8; }
+  .flow-box.model { background: var(--amber-light); border: 1px solid #fde68a; }
+  .flow-box.output { background: var(--green-light); border: 1px solid #a7f3d0; }
+  .flow-box.problem { background: var(--red-light); border: 1px solid #fca5a5; color: var(--red); }
+  .flow-box.new { background: #dbeafe; border: 2px solid var(--blue); color: var(--blue); }
+  .flow-arrow { font-size: 1.2rem; color: var(--muted); padding: 0 0.35rem; flex-shrink: 0; }
+  .flow-sub { font-size: 0.65rem; color: var(--muted); display: block; font-weight: 400; }
+  .flow-box.new .flow-sub { color: #3b82f6; }
+  .flow-box.problem .flow-sub { color: var(--red); }
+  .flow-branch { margin-left: 3.5rem; position: relative; }
+  .flow-branch::before { content: '└'; position: absolute; left: -1.5rem; top: 0.55rem; color: var(--muted); font-size: 1rem; }
+  .gap-box {
+    background: var(--amber-light);
+    border-left: 3px solid var(--amber);
+    padding: 0.8rem 1.2rem;
+    margin: 1rem 0;
+    border-radius: 0 8px 8px 0;
+    font-size: 0.85rem;
+  }
+  .gap-box strong { color: var(--amber); }
+  .gap-box ul { margin: 0.4rem 0 0 1.2rem; padding: 0; }
+  .gap-box li { margin: 0.2rem 0; }
+  .compute-badge {
+    display: inline-block;
+    padding: 0.1rem 0.4rem;
+    border-radius: 4px;
+    font-size: 0.55rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-top: 0.2rem;
+  }
+  .cb-cpu { background: #e0e7ff; color: #4338ca; }
+  .cb-gpu { background: #fce7f3; color: #be185d; }
+  .cb-unknown { background: #f3f4f6; color: #6b7280; }
+
+  /* === PEOPLE === */
+  .people-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    margin: 0.75rem 0;
+  }
+  .person {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 0.85rem;
+  }
+  .person.ghost { border-style: dashed; opacity: 0.6; }
+  .person-name { font-weight: 600; }
+  .person-role { color: var(--muted); font-size: 0.75rem; }
+  .badge {
+    font-size: 0.6rem;
+    padding: 0.1rem 0.4rem;
+    border-radius: 4px;
+    font-weight: 700;
+    text-transform: uppercase;
+    flex-shrink: 0;
+    margin-left: auto;
+  }
+  .b-yes { background: var(--green-light); color: var(--green); }
+  .b-maybe { background: var(--amber-light); color: var(--amber); }
+  .b-champ { background: #fef3c7; color: #92400e; border: 1px solid #fbbf24; }
+  .b-no { background: #f3f4f6; color: var(--gray); }
+
+  /* === CONTEXT CARDS === */
+  .context-card {
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+  }
+  .ctx-warn { background: var(--red-light); }
+  .ctx-info { background: var(--card); border: 1px solid var(--border); }
+
+  /* === BLOC SEPARATOR === */
+  .bloc-separator {
+    margin: 3rem 0 2rem;
+    padding: 1.2rem 1.5rem;
+    background: var(--dark);
+    color: #fff;
+    border-radius: 12px;
+    text-align: center;
+  }
+  .bloc-separator h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.3rem;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+    border: none;
+    color: #fff;
+  }
+  .bloc-separator p {
+    font-size: 0.8rem;
+    opacity: 0.7;
+    margin-top: 0.25rem;
+  }
+
+  /* === DISCOVERY SHEET: TRIPTYCH === */
+  .discovery-sheet {
+    margin: 1.5rem 0;
+  }
+  .ds-legend {
+    display: flex; gap: 1rem; margin-bottom: 1rem; font-size: 0.75rem; color: var(--muted); flex-wrap: wrap;
+  }
+  .ds-legend span { display: flex; align-items: center; gap: 0.3rem; }
+  .legend-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+  /* Section labels */
+  .ds-section-label {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .ds-label-tag {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.6rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+  }
+  .ds-label-current { background: var(--red-light); color: var(--red); }
+  .ds-label-bridge { background: var(--blue-light); color: var(--blue); }
+  .ds-label-future { background: var(--green-light); color: var(--green); }
+
+  /* Bullseye — LARGE */
+  .bullseye {
+    position: relative;
+    width: 100%;
+    max-width: 820px;
+    margin: 0 auto;
+    min-height: 750px;
+  }
+  .ring {
+    position: absolute;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .ring-outer {
+    width: 100%; height: 100%;
+    top: 0; left: 0;
+    background: #fefce8;
+    border: 2px solid #facc15;
+  }
+  .ring-mid {
+    width: 60%; height: 60%;
+    top: 20%; left: 20%;
+    background: #fff7ed;
+    border: 2px solid #fb923c;
+  }
+  .ring-inner {
+    width: 26%; height: 26%;
+    top: 37%; left: 37%;
+    background: #fef2f2;
+    border: 2px solid #ef4444;
+  }
+  .ring-label {
+    position: absolute;
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    opacity: 0.5;
+  }
+  .ring-outer .ring-label { top: 3%; left: 50%; transform: translateX(-50%); color: #a16207; }
+  .ring-mid .ring-label { top: 5%; left: 50%; transform: translateX(-50%); color: #c2410c; }
+  .ring-inner .ring-label { top: 8%; left: 50%; transform: translateX(-50%); color: #dc2626; }
+  .pain-item {
+    position: absolute;
+    padding: 0.4rem 0.7rem;
+    border-radius: 8px;
+    font-size: 0.78rem;
+    font-weight: 500;
+    line-height: 1.35;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.2s;
+    max-width: 180px;
+    text-align: center;
+    z-index: 2;
+    border: 2px solid transparent;
+  }
+  .pain-item:hover { transform: scale(1.05); }
+  .pain-item.pi-tech { background: #fee2e2; color: #991b1b; border-color: #fca5a5; }
+  .pain-item.pi-ops { background: #ffedd5; color: #9a3412; border-color: #fdba74; }
+  .pain-item.pi-biz { background: #fef9c3; color: #854d0e; border-color: #fde047; }
+  .pain-item[data-state="confirmed"] {
+    border-color: var(--red) !important;
+    box-shadow: 0 0 0 2px rgba(220,38,38,0.2);
+  }
+  .pain-item[data-state="confirmed"]::after { content: ' ✓'; font-weight: 700; color: var(--red); }
+  .pain-item[data-state="resolved"] {
+    opacity: 0.35; text-decoration: line-through; border-color: var(--green) !important;
+  }
+  .pain-item[data-state="resolved"]::after { content: ' ✓'; font-weight: 700; color: var(--green); }
+  .pain-item[data-state="discover"] {
+    border-style: dashed !important; border-width: 2px !important; border-color: var(--blue) !important;
+    background: repeating-linear-gradient(-45deg, transparent, transparent 3px, rgba(51,133,255,0.06) 3px, rgba(51,133,255,0.06) 6px);
+    animation: pulse-discover 2s ease-in-out infinite;
+  }
+  .pain-item[data-state="discover"]::after { content: ' 🎯'; font-size: 0.75rem; }
+  @keyframes pulse-discover { 0%,100%{box-shadow:0 0 0 0 rgba(51,133,255,0.25);} 50%{box-shadow:0 0 0 4px rgba(51,133,255,0.12);} }
+  .pain-sub { display: block; font-size: 0.65rem; font-weight: 400; opacity: 0.7; margin-top: 0.15rem; }
+
+  /* Bridge arrow */
+  .ds-bridge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1.5rem 0;
+    gap: 0;
+  }
+  .ds-bridge-line {
+    flex: 1;
+    height: 3px;
+    background: linear-gradient(90deg, var(--red), var(--blue));
+  }
+  .ds-bridge-arrow {
+    font-size: 1.5rem;
+    color: var(--blue);
+    line-height: 1;
+  }
+  .ds-bridge-label {
+    padding: 0.4rem 1rem;
+    background: var(--blue-light);
+    border: 2px solid var(--blue);
+    border-radius: 100px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--blue);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    white-space: nowrap;
+  }
+
+  /* Capability pills (bridge + future) */
+  .cap-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    margin: 0.75rem 0;
+  }
+  .cap-pill {
+    padding: 0.5rem 0.8rem;
+    border-radius: 10px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    line-height: 1.35;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.2s;
+    border: 2px solid transparent;
+  }
+  .cap-pill:hover { transform: scale(1.02); }
+  .cap-pill .cap-sub { display: block; font-size: 0.68rem; font-weight: 400; opacity: 0.7; margin-top: 0.1rem; }
+  .cap-pill .cap-question { display: block; font-size: 0.68rem; font-weight: 500; color: var(--blue); margin-top: 0.25rem; font-style: italic; }
+  .cap-pill .cap-question::before { content: '→ Ask: '; font-style: normal; font-weight: 700; }
+  /* Bridge pills — blue */
+  .cap-pill.cap-bridge { background: var(--blue-light); color: #1e40af; border-color: #93c5fd; }
+  /* Future pills — green */
+  .cap-pill.cap-future { background: var(--green-light); color: #166534; border-color: #86efac; }
+  /* States — same mechanic */
+  .cap-pill[data-state="confirmed"] { border-color: currentColor !important; box-shadow: 0 0 0 2px rgba(0,0,0,0.08); }
+  .cap-pill[data-state="confirmed"]::after { content: ' ✓'; font-weight: 700; }
+  .cap-pill[data-state="discover"] {
+    border-style: dashed !important; border-color: var(--blue) !important;
+    animation: pulse-discover 2s ease-in-out infinite;
+  }
+  .cap-pill[data-state="discover"]::after { content: ' 🎯'; font-size: 0.75rem; }
+
+  /* Unified discovery counter */
+  .discover-counter {
+    text-align: center;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--dark);
+  }
+  .discover-counter .count-num { font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+
+  /* === TALK TRACK === */
+  /* Compact progress bar */
+  .tt-progress-row {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.5rem 1rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-bottom: 0.75rem;
+  }
+  .tt-progress-row .pb-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); white-space: nowrap; }
+  .tt-progress-row .pb-track { flex: 1; height: 6px; background: #e5e7eb; border-radius: 3px; overflow: hidden; }
+  .tt-progress-row .pb-fill { height: 100%; border-radius: 3px; transition: width 0.4s ease; width: 0%; background: var(--green); }
+  .tt-progress-row .pb-count { font-size: 0.8rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  /* 2-column phase grid */
+  .tt-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+  }
+  .tt-phase {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+  /* Make the last phase span full width if odd count */
+  .tt-grid .tt-phase:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+  .tt-header {
+    padding: 0.45rem 0.75rem;
+    font-weight: 600;
+    font-size: 0.8rem;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.4rem;
+  }
+  .tt-header .tt-dur { font-weight: 400; font-size: 0.7rem; opacity: 0.85; }
+  .tt-header .tt-phase-progress { font-weight: 400; font-size: 0.7rem; opacity: 0.85; margin-left: auto; }
+  .bg-1 { background: #4b5563; }
+  .bg-2 { background: var(--blue); }
+  .bg-3 { background: #0d9488; }
+  .bg-4 { background: var(--green); }
+  .bg-5 { background: var(--amber); }
+  .tt-body { padding: 0.5rem 0.6rem; background: var(--card); }
+  .tt-q {
+    padding: 0.3rem 0.5rem;
+    margin: 0.2rem 0;
+    background: var(--bg);
+    border-radius: 5px;
+    font-size: 0.78rem;
+    line-height: 1.35;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.15s;
+  }
+  .tt-q:hover { background: var(--blue-light); }
+  .tt-q.checked { text-decoration: line-through; opacity: 0.45; }
+  .tt-q::before { content: '○ '; color: var(--muted); }
+  .tt-q.checked::before { content: '✓ '; color: var(--green); }
+
+  /* Intel pills inside talk track */
+  .tt-intel-label {
+    font-size: 0.6rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--blue);
+    margin: 0.4rem 0 0.15rem;
+    padding-top: 0.35rem;
+    border-top: 1px dashed var(--border);
+  }
+  .dz-q {
+    padding: 0.35rem 0.7rem;
+    margin: 0.25rem 0;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.2s;
+  }
+  .dz-q.dz-known {
+    background: var(--green-light);
+    border: 1px solid #a7f3d0;
+    color: var(--green);
+  }
+  .dz-q.dz-known::before { content: '✓ '; font-weight: 700; }
+  .dz-q.dz-unknown {
+    background: var(--bg);
+    border: 1px dashed var(--blue);
+    color: var(--text);
+  }
+  .dz-q.dz-unknown::before { content: '🎯 '; }
+  .dz-q.dz-unknown:hover { background: var(--blue-light); border-style: solid; }
+  .dz-q .dz-a { display: block; font-size: 0.72rem; color: var(--green); font-weight: 500; margin-top: 0.15rem; }
+
+  @media print {
+    body { max-width: 100%; padding: 1rem; font-size: 13px; }
+    .tt-q:hover { background: var(--bg); }
+    .bloc-separator { break-before: page; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!-- HEADER                                              -->
+<!-- ═══════════════════════════════════════════════════ -->
+<div class="header">
+  <h1>L&amp;T ECC — Analytics CoE</h1>
+  <div class="header-meta">
+    <span><strong>Call:</strong> Tonight — March 16, 2026</span>
+    <span><strong>Type:</strong> Discovery Call #1 — L&amp;T ECC + Microsoft India</span>
+    <span><strong>Deal:</strong> MACC-funded — P&amp;ID VLM scaling</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!-- BLOC 1 : BRIEF — read once before the call          -->
+<!-- ═══════════════════════════════════════════════════ -->
+
+<!-- 1. WHAT THEY DO -->
+<h2><span class="num">1</span> What they do</h2>
+
+<!-- Two cards side by side: Who + Their World -->
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:0.75rem; margin-bottom:0.75rem;">
+
+  <!-- CARD 1: Who -->
+  <div style="background:var(--card); border:1px solid var(--border); border-radius:14px; padding:1.2rem 1.4rem;">
+    <div style="font-size:0.6rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted); font-weight:700; margin-bottom:0.6rem;">Who</div>
+    <div style="font-weight:700; font-size:1.1rem; margin-bottom:0.3rem;">L&amp;T ECC — Analytics CoE</div>
+    <div style="font-size:0.82rem; line-height:1.55; color:var(--muted); margin-bottom:0.6rem;">
+      Engineering arm of <strong style="color:var(--text);">Larsen &amp; Toubro</strong> <span class="explainer">(= India's largest infrastructure conglomerate, ₹2T+ revenue)</span>. The Analytics Center of Excellence builds AI tools for heavy engineering — oil refineries, power plants, chemical facilities.
+    </div>
+    <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
+      <span style="background:var(--bg); font-size:0.68rem; font-weight:600; padding:0.2rem 0.6rem; border-radius:100px; color:var(--muted);">🇮🇳 Mumbai HQ</span>
+      <span style="background:var(--bg); font-size:0.68rem; font-weight:600; padding:0.2rem 0.6rem; border-radius:100px; color:var(--muted);">🏗️ L&amp;T Group ($25B+)</span>
+      <span style="background:var(--bg); font-size:0.68rem; font-weight:600; padding:0.2rem 0.6rem; border-radius:100px; color:var(--muted);">🧪 Analytics CoE</span>
+    </div>
+  </div>
+
+  <!-- CARD 2: Their World -->
+  <div style="background:var(--card); border:1px solid var(--border); border-radius:14px; padding:1.2rem 1.4rem;">
+    <div style="font-size:0.6rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted); font-weight:700; margin-bottom:0.6rem;">Their world</div>
+    <div style="font-size:0.82rem; line-height:1.55; margin-bottom:0.6rem;">
+      They digitize <strong>P&amp;ID blueprints</strong> <span class="explainer">(= Piping &amp; Instrumentation Diagrams — massive technical drawings showing every pipe, valve, and instrument in an industrial plant)</span>. Engineers currently review these manually. The CoE is building a VLM-based <span class="explainer">(= Vision Language Model — AI that "reads" images)</span> pipeline to automate extraction.
+    </div>
+    <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
+      <span style="background:#fef9c3; color:#92400e; font-size:0.68rem; font-weight:600; padding:0.2rem 0.6rem; border-radius:100px;">Heavy industry — refineries, power plants</span>
+      <span style="background:#eef4ff; color:var(--blue); font-size:0.68rem; font-weight:600; padding:0.2rem 0.6rem; border-radius:100px;">P&amp;ID blueprint digitization</span>
+      <span style="background:#fef2f2; color:#b91c1c; font-size:0.68rem; font-weight:600; padding:0.2rem 0.6rem; border-radius:100px;">VLM + CV multi-model on GPU</span>
+      <span style="background:#f0fdf4; color:var(--green); font-size:0.68rem; font-weight:600; padding:0.2rem 0.6rem; border-radius:100px;">Microsoft partnership (MACC-funded)</span>
+    </div>
+  </div>
+
+</div>
+
+<!-- 2. STAGE OF THE OPPORTUNITY -->
+<h2><span class="num">2</span> Stage of the opportunity</h2>
+<div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:0.6rem; margin-bottom:0.5rem;">
+  <div style="background:var(--red-light); border:1px solid #fca5a5; border-radius:10px; padding:0.7rem; text-align:center;">
+    <div style="font-size:0.6rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted); font-weight:700;">Migration</div>
+    <div style="font-weight:600; font-size:0.85rem; margin-top:0.25rem;">Pre-Ray</div>
+    <div style="font-size:0.72rem; color:var(--muted);">Celery/Redis <span class="explainer">(task queue)</span> today</div>
+  </div>
+  <div style="background:var(--blue-light); border:1px solid #93bbfd; border-radius:10px; padding:0.7rem; text-align:center;">
+    <div style="font-size:0.6rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted); font-weight:700;">Infra</div>
+    <div style="font-weight:600; font-size:0.85rem; margin-top:0.25rem;">AKS + GPU pods</div>
+    <div style="font-size:0.72rem; color:var(--muted);">Azure Kubernetes Service <span class="explainer">(cloud container platform)</span></div>
+  </div>
+  <div style="background:var(--blue-light); border:1px solid #93bbfd; border-radius:10px; padding:0.7rem; text-align:center;">
+    <div style="font-size:0.6rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted); font-weight:700;">Budget</div>
+    <div style="font-weight:600; font-size:0.85rem; margin-top:0.25rem;">MACC</div>
+    <div style="font-size:0.72rem; color:var(--muted);">Microsoft consumption credits</div>
+  </div>
+  <div style="background:var(--red-light); border:1px solid #fca5a5; border-radius:10px; padding:0.7rem; text-align:center;">
+    <div style="font-size:0.6rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted); font-weight:700;">Timeline</div>
+    <div style="font-weight:600; font-size:0.85rem; color:var(--red); margin-top:0.25rem;">~3 weeks</div>
+    <div style="font-size:0.72rem; color:var(--muted);">"Tight deadline" — Sakshi</div>
+  </div>
+</div>
+
+<!-- 3. THEIR ML WORKFLOW -->
+<h2><span class="num">3</span> Their ML workflow</h2>
+
+<div class="workflow-container">
+  <div class="workflow-label wf-current">What they do today</div>
+
+  <div class="flow-row">
+    <div class="flow-box data">
+      <div style="font-size:0.58rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--muted); font-weight:700; margin-bottom:0.3rem;">📥 P&amp;ID Upload</div>
+      React + FastAPI <span class="explainer">(= Python web API)</span><span class="flow-sub">User uploads PDF → stored in Azure Blob</span><span class="compute-badge cb-cpu">CPU · FastAPI</span>
+    </div>
+    <span class="flow-arrow">→</span>
+    <div class="flow-box problem">
+      <div style="font-size:0.58rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--red); font-weight:700; margin-bottom:0.3rem;">⚙️ Page Splitting</div>
+      Celery <span class="explainer">(= Python task queue)</span><span class="flow-sub">PDF → per-page images via orchestration layer</span><span class="compute-badge cb-cpu">CPU · Celery/Redis</span>
+    </div>
+    <span class="flow-arrow">→</span>
+    <div class="flow-box model">
+      <div style="font-size:0.58rem; text-transform:uppercase; letter-spacing:0.08em; color:#7c3aed; font-weight:700; margin-bottom:0.3rem;">🧠 Multi-Model Inference</div>
+      Triton/TorchServe <span class="explainer">(= model serving)</span><span class="flow-sub">CV detection + VLM analysis on GPU pods</span><span class="compute-badge cb-gpu">GPU · H100 <span class="explainer">(Nvidia's fastest)</span></span>
+    </div>
+    <span class="flow-arrow">→</span>
+    <div class="flow-box model">
+      <div style="font-size:0.58rem; text-transform:uppercase; letter-spacing:0.08em; color:#7c3aed; font-weight:700; margin-bottom:0.3rem;">🎨 Pygame Rendering</div>
+      Headless Pygame <span class="explainer">(= graphics lib, no screen)</span><span class="flow-sub">Annotates diagrams on CPU Node Pool 3</span><span class="compute-badge cb-cpu">CPU · Pygame</span>
+    </div>
+    <span class="flow-arrow">→</span>
+    <div class="flow-box output">
+      <div style="font-size:0.58rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--green); font-weight:700; margin-bottom:0.3rem;">🚀 Results &amp; Notify</div>
+      Redis cache + Kafka <span class="explainer">(= event streaming)</span><span class="flow-sub">Notification → frontend displays results</span><span class="compute-badge cb-cpu">Redis · Kafka</span>
+    </div>
+  </div>
+
+  <div style="margin-top:1rem; margin-bottom:0.5rem; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.08em; font-weight:700; color:var(--red);">The gap</div>
+  <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:0.5rem; margin-bottom:0.5rem;">
+    <div style="background:#fef2f2; border:1px solid #fca5a5; border-radius:8px; padding:0.6rem 0.7rem; font-size:0.78rem;">
+      <div style="font-weight:700; margin-bottom:0.2rem;">💥 Celery queue crashes</div>
+      <div style="color:var(--muted); font-size:0.73rem;">Redis broker chokes on large PDFs — tasks stuck or lost, no retry logic.</div>
+    </div>
+    <div style="background:#fef2f2; border:1px solid #fca5a5; border-radius:8px; padding:0.6rem 0.7rem; font-size:0.78rem;">
+      <div style="font-weight:700; margin-bottom:0.2rem;">🔥 GPU pods idle/overloaded</div>
+      <div style="color:var(--muted); font-size:0.73rem;">Static GPU node pool — sits empty between jobs or crashes under multi-model load.</div>
+    </div>
+    <div style="background:#fef2f2; border:1px solid #fca5a5; border-radius:8px; padding:0.6rem 0.7rem; font-size:0.78rem;">
+      <div style="font-weight:700; margin-bottom:0.2rem;">⚡ No fault tolerance</div>
+      <div style="color:var(--muted); font-size:0.73rem;">One pod failure kills the pipeline — full restart, no checkpointing.</div>
+    </div>
+  </div>
+  <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:0.5rem;">
+    <div style="background:#fff7ed; border:1px solid #fdba74; border-radius:8px; padding:0.6rem 0.7rem; font-size:0.78rem;">
+      <div style="font-weight:700; margin-bottom:0.2rem;">🐢 Sequential bottleneck</div>
+      <div style="color:var(--muted); font-size:0.73rem;">Multi-pod design exists but orchestration is manual — "10 pages take 2× longer".</div>
+    </div>
+    <div style="background:#fff7ed; border:1px solid #fdba74; border-radius:8px; padding:0.6rem 0.7rem; font-size:0.78rem;">
+      <div style="font-weight:700; margin-bottom:0.2rem;">👻 Azure ML didn't work</div>
+      <div style="color:var(--muted); font-size:0.73rem;">Already tried Azure ML for orchestration — abandoned, looking for alternatives.</div>
+    </div>
+  </div>
+
+  <div class="workflow-label wf-target" style="margin-top:1.5rem;">Where they want to go</div>
+
+  <div class="flow-row">
+    <div class="flow-box data">
+      <div style="font-size:0.58rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--muted); font-weight:700; margin-bottom:0.3rem;">📥 P&amp;ID Upload</div>
+      Same React + FastAPI<span class="flow-sub">No changes to frontend</span><span class="compute-badge cb-cpu">CPU</span>
+    </div>
+    <span class="flow-arrow">→</span>
+    <div class="flow-box new">
+      <div style="font-size:0.58rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--green); font-weight:700; margin-bottom:0.3rem;">⚙️ Ray Data Pipeline</div>
+      Distributed page splitting<span class="flow-sub">Parallel preprocessing — replaces Celery</span><span class="compute-badge cb-cpu">CPU · auto-scaled</span>
+    </div>
+    <span class="flow-arrow">→</span>
+    <div class="flow-box new">
+      <div style="font-size:0.58rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--green); font-weight:700; margin-bottom:0.3rem;">🧠 Ray Serve Multi-Model</div>
+      CV + VLM composed<span class="flow-sub">Auto-batched, elastic GPU allocation</span><span class="compute-badge cb-gpu">GPU · elastic H100</span>
+    </div>
+    <span class="flow-arrow">→</span>
+    <div class="flow-box new">
+      <div style="font-size:0.58rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--green); font-weight:700; margin-bottom:0.3rem;">🎨 Parallel Rendering</div>
+      Annotation pipeline<span class="flow-sub">Fault-tolerant, distributed Pygame</span><span class="compute-badge cb-cpu">CPU · auto-scaled</span>
+    </div>
+    <span class="flow-arrow">→</span>
+    <div class="flow-box output">
+      <div style="font-size:0.58rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--green); font-weight:700; margin-bottom:0.3rem;">🚀 Results</div>
+      Same delivery — faster<span class="flow-sub">Redis + Kafka — resilient</span>
+    </div>
+  </div>
+
+  <div class="flow-branch">
+    <div class="flow-row" style="margin:0;">
+      <div class="flow-box new" style="font-size:0.75rem;">
+        <div style="font-size:0.55rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--green); font-weight:700; margin-bottom:0.2rem;">🔀 Hybrid routing</div>
+        CPU tasks → cheap nodes, GPU tasks → H100<span class="flow-sub">heterogeneous compute <span class="explainer">(= different hardware for different workloads)</span></span>
+      </div>
+      <span class="flow-arrow" style="font-size:1rem;">→</span>
+      <div class="flow-box output" style="font-size:0.75rem;">Replace Celery/Redis<span class="flow-sub">Ray's distributed queue — fault tolerance + checkpointing built in</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- 4. WHO'S ON THE CALL -->
+<h2><span class="num">4</span> Who's on the call</h2>
+<div class="people-grid">
+  <div class="person" style="border-color: #fbbf24;">
+    <div><div class="person-name">Balaji</div><div class="person-role">Analytics CoE Lead — owns the P&amp;ID VLM project, our champion</div></div>
+    <span class="badge b-champ">champion</span>
+  </div>
+  <div class="person">
+    <div><div class="person-name">Nishant</div><div class="person-role">ML Engineer — builds the VLM pipeline, hands-on technical</div></div>
+    <span class="badge b-yes">✓</span>
+  </div>
+  <div class="person">
+    <div><div class="person-name">Naveen</div><div class="person-role">Infrastructure / DevOps — manages AKS + GPU clusters</div></div>
+    <span class="badge b-yes">✓</span>
+  </div>
+  <div class="person">
+    <div><div class="person-name">Afser</div><div class="person-role">Unknown role — possibly ML or data engineering</div></div>
+    <span class="badge b-maybe">maybe</span>
+  </div>
+  <div class="person ghost">
+    <div><div class="person-name">??? (Exec above Balaji)</div><div class="person-role">Senior leader — may or may not join, no name yet</div></div>
+    <span class="badge b-no">ghost</span>
+  </div>
+</div>
+
+<!-- 5. CONTEXT & WHAT THEY SAID -->
+<h2><span class="num">5</span> Context to remember</h2>
+<div style="font-size:0.85rem; display:grid; gap:0.5rem; margin-bottom:0.75rem;">
+  <div class="context-card ctx-warn">
+    <strong>⚠️ Omar can't make the call</strong> — Our SE isn't available tonight. Alexandre runs solo; keep it discovery-only, no live demo or deep technical architecture.
+  </div>
+  <div class="context-card ctx-info">
+    <strong>📌 First contact via Sakshi (Microsoft India)</strong> — She brokered the intro. L&amp;T is a MACC customer, Microsoft wants them to consume Azure credits via Anyscale.
+  </div>
+  <div class="context-card ctx-info">
+    <strong>📌 Omar classified the workload as multi-model serving</strong> — P&amp;ID analysis runs multiple models (VLM + CV + OCR) on the same input → maps to Ray Serve, not Ray Jobs. Key architectural insight for positioning.
+  </div>
+</div>
+<div class="verbatim">
+  <strong>Sakshi (Microsoft):</strong> "They have a 3-week timeline to show results — the CoE is under pressure to prove the AI investment is worth it."
+</div>
+<div class="verbatim">
+  <strong>Omar (SE):</strong> "This is a Ray Serve play. Multiple models on the same document, heterogeneous GPU requirements — classic multi-model serving."
+</div>
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!-- BLOC 2 : COCKPIT — use during the call               -->
+<!-- ═══════════════════════════════════════════════════ -->
+
+<div class="bloc-separator">
+  <h2>Cockpit</h2>
+  <p>Everything below is for during the call — interactive, scroll as you go</p>
+</div>
+
+<!-- ═══ AGENDA / CONTRACT OPENER ═══ -->
+<div style="background: linear-gradient(135deg, #1a1a1a, #2d2d2d); color:#fff; border-radius:14px; padding:1.75rem 2rem; margin-bottom:2rem; position:relative; overflow:hidden;">
+  <div style="position:absolute; top:0; right:0; width:120px; height:120px; background:rgba(51,133,255,0.08); border-radius:0 0 0 120px;"></div>
+  <div style="font-size:0.65rem; text-transform:uppercase; letter-spacing:0.12em; color:rgba(255,255,255,0.45); font-weight:700; margin-bottom:0.75rem;">🎙️ Say this first — 60 seconds</div>
+
+  <div style="margin-bottom:1rem;">
+    <div style="font-size:0.6rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--blue); font-weight:700; margin-bottom:0.3rem;">1 · Anchor — what brought us together</div>
+    <div style="font-size:0.92rem; line-height:1.5; color:rgba(255,255,255,0.9);">"Sakshi briefed us on your <strong style="color:#fff;">P&amp;ID analysis project</strong> — you're running a multi-model VLM pipeline on Azure and hitting scaling walls with the current Celery + GPU setup. She thought we might be able to help."</div>
+  </div>
+
+  <div style="margin-bottom:1rem;">
+    <div style="font-size:0.6rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--blue); font-weight:700; margin-bottom:0.3rem;">2 · Value promise — what THEY get from this call</div>
+    <div style="font-size:0.92rem; line-height:1.5; color:rgba(255,255,255,0.9);">"By the end of this call, I'd like you to have a <strong style="color:#fff;">clear picture of whether distributed processing with Ray could solve the bottleneck</strong> you're seeing — and if it can, what the fastest path to a working POC looks like within your <strong style="color:#fff;">3-week timeline</strong>."</div>
+  </div>
+
+  <div style="margin-bottom:0.5rem;">
+    <div style="font-size:0.6rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--blue); font-weight:700; margin-bottom:0.3rem;">3 · Ask + add — make it THEIR agenda too</div>
+    <div style="font-size:0.92rem; line-height:1.5; color:rgba(255,255,255,0.9);">"Does that sound useful? <strong style="color:#fff;">Is there anything else you'd want to cover today?</strong>"</div>
+  </div>
+
+  <div style="margin-top:1.25rem; padding-top:0.75rem; border-top:1px solid rgba(255,255,255,0.1); display:flex; gap:1.5rem; font-size:0.7rem; color:rgba(255,255,255,0.4);">
+    <span>⏱ ~45 min call</span>
+    <span>📌 Goal: understand pipeline, validate Ray Serve fit, scope POC</span>
+    <span>⚠️ Solo — no SE, discovery only</span>
+  </div>
+</div>
+
+<!-- ═══ DISCOVERY SHEET ═══ -->
+<div class="discovery-sheet">
+
+  <!-- LEGEND -->
+  <div class="ds-legend">
+    <span>Click to cycle: <span style="color:var(--blue); font-weight:600;">🎯 to discover</span> → <span style="color:var(--red); font-weight:600;">✓ confirmed</span> → <span style="color:var(--green); font-weight:600;">✓ resolved</span></span>
+    <span style="margin-left:0.5rem;">│</span>
+    <span><span class="legend-dot" style="background:#fee2e2; border:1px solid #fca5a5;"></span> Technical</span>
+    <span><span class="legend-dot" style="background:#ffedd5; border:1px solid #fdba74;"></span> Operational</span>
+    <span><span class="legend-dot" style="background:#fef9c3; border:1px solid #fde047;"></span> Business</span>
+  </div>
+
+  <!-- ───── CURRENT STATE ───── -->
+  <div class="ds-section-label">
+    <span class="ds-label-tag ds-label-current">Current State</span> Where they hurt today
+  </div>
+
+  <div class="bullseye">
+    <div class="ring ring-outer"><span class="ring-label">Business Impact</span></div>
+    <div class="ring ring-mid"><span class="ring-label">Operational</span></div>
+    <div class="ring ring-inner"><span class="ring-label">Technical</span></div>
+
+    <!-- INNER — Technical (infra & tooling problems) -->
+    <div class="pain-item pi-tech" data-state="discover" style="top:30%; left:28%;" onclick="cyclePain(this)">Celery crashes at scale<span class="pain-sub">task queue fails under heavy P&amp;ID batches</span></div>
+    <div class="pain-item pi-tech" data-state="discover" style="top:55%; left:26%;" onclick="cyclePain(this)">GPU idle or overloaded<span class="pain-sub">no smart routing between models</span></div>
+    <div class="pain-item pi-tech" data-state="discover" style="top:30%; left:55%;" onclick="cyclePain(this)">No fault tolerance<span class="pain-sub">one failed task → restart entire batch</span></div>
+    <div class="pain-item pi-tech" data-state="discover" style="top:42%; left:42%;" onclick="cyclePain(this)">Azure ML didn't work<span class="pain-sub">tried and abandoned — why?</span></div>
+    <div class="pain-item pi-tech" data-state="discover" style="top:55%; left:55%;" onclick="cyclePain(this)">Sequential model calls<span class="pain-sub">VLM → CV → OCR one at a time, no parallelism</span></div>
+
+    <!-- MIDDLE — Operational (team & workflow consequences) -->
+    <div class="pain-item pi-ops" data-state="discover" style="top:15%; left:10%;" onclick="cyclePain(this)">Can't process in parallel<span class="pain-sub">blueprints queued, not batched</span></div>
+    <div class="pain-item pi-ops" data-state="discover" style="top:70%; left:8%;" onclick="cyclePain(this)">Engineers babysit pipeline<span class="pain-sub">manual restarts, monitoring, hand-holding</span></div>
+    <div class="pain-item pi-ops" data-state="discover" style="top:15%; left:64%;" onclick="cyclePain(this)">No visibility<span class="pain-sub">which job failed, where, why?</span></div>
+
+    <!-- OUTER — Business Impact (the "so what?" consequences) -->
+    <div class="pain-item pi-biz" data-state="discover" style="top:2%; left:22%;" onclick="cyclePain(this)">CoE can't scale to production<span class="pain-sub">prototype works, can't handle real volume</span></div>
+    <div class="pain-item pi-biz" data-state="discover" style="top:88%; left:22%;" onclick="cyclePain(this)">Manual review bottleneck<span class="pain-sub">humans still checking what AI should catch</span></div>
+    <div class="pain-item pi-biz" data-state="discover" style="top:2%; left:58%;" onclick="cyclePain(this)">AI investment at risk<span class="pain-sub">3-week deadline to prove value — clock ticking</span></div>
+    <div class="pain-item pi-biz" data-state="discover" style="top:88%; left:58%;" onclick="cyclePain(this)">L&amp;T engineering credibility<span class="pain-sub">CoE must prove AI ROI to leadership</span></div>
+    <div class="pain-item pi-biz" data-state="discover" style="top:45%; left:2%;" onclick="cyclePain(this)">Talent stuck on infra<span class="pain-sub">ML engineers fixing plumbing, not building models</span></div>
+  </div>
+
+  <!-- ───── BRIDGE ARROW ───── -->
+  <div class="ds-bridge">
+    <div class="ds-bridge-line"></div>
+    <div class="ds-bridge-label">Required Capabilities</div>
+    <div class="ds-bridge-line" style="background: linear-gradient(90deg, var(--blue), var(--green));"></div>
+    <div class="ds-bridge-arrow">→</div>
+  </div>
+
+  <!-- ───── REQUIRED CAPABILITIES ───── -->
+  <div class="ds-section-label">
+    <span class="ds-label-tag ds-label-bridge">Required Capabilities</span> What they need to get there
+  </div>
+
+  <div class="cap-grid">
+    <div class="cap-pill cap-bridge" data-state="discover" onclick="cycleCap(this)">Reliable distributed task queue<span class="cap-sub">replace Celery/Redis — no more crashes under load</span></div>
+    <div class="cap-pill cap-bridge" data-state="discover" onclick="cycleCap(this)">Parallel blueprint processing<span class="cap-sub">batch P&amp;ID documents instead of queuing one by one</span></div>
+    <div class="cap-pill cap-bridge" data-state="discover" onclick="cycleCap(this)">GPU auto-scaling per model<span class="cap-sub">right-size GPU for VLM vs CV vs OCR independently</span></div>
+    <div class="cap-pill cap-bridge" data-state="discover" onclick="cycleCap(this)">Fault tolerance &amp; checkpointing<span class="cap-sub">failed task retries without restarting the batch</span></div>
+    <div class="cap-pill cap-bridge" data-state="discover" onclick="cycleCap(this)">Multi-model serving on shared infra<span class="cap-sub">serve VLM + CV + OCR from one cluster, route intelligently</span></div>
+    <div class="cap-pill cap-bridge" data-state="discover" onclick="cycleCap(this)">Pipeline observability<span class="cap-sub">see which model, which document, which step failed</span></div>
+  </div>
+
+  <!-- ───── BRIDGE ARROW 2 ───── -->
+  <div class="ds-bridge">
+    <div class="ds-bridge-line" style="background: linear-gradient(90deg, var(--blue), var(--green));"></div>
+    <div class="ds-bridge-label" style="background: var(--green-light); border-color: var(--green); color: var(--green);">Future State</div>
+    <div class="ds-bridge-line" style="background: var(--green);"></div>
+    <div class="ds-bridge-arrow" style="color: var(--green);">→</div>
+  </div>
+
+  <!-- ───── FUTURE STATE ───── -->
+  <div class="ds-section-label">
+    <span class="ds-label-tag ds-label-future">Future State</span> The business outcomes they're after
+  </div>
+
+  <div class="cap-grid">
+    <div class="cap-pill cap-future" data-state="discover" onclick="cycleCap(this)">Processing time: hours → minutes<span class="cap-sub">batch of P&amp;ID blueprints processed in parallel, not sequentially</span><span class="cap-question">How long does a batch take today vs. what would be acceptable?</span></div>
+    <div class="cap-pill cap-future" data-state="discover" onclick="cycleCap(this)">Engineers build features, not infra<span class="cap-sub">ML team focuses on model quality, not pipeline plumbing</span><span class="cap-question">If infra were solved, what would your team build next?</span></div>
+    <div class="cap-pill cap-future" data-state="discover" onclick="cycleCap(this)">Deliver within the 3-week window<span class="cap-sub">prove AI value to L&amp;T leadership on time</span><span class="cap-question">What happens if the 3-week deadline passes without results?</span></div>
+    <div class="cap-pill cap-future" data-state="discover" onclick="cycleCap(this)">Scale P&amp;ID analysis across L&amp;T projects<span class="cap-sub">CoE becomes the AI platform for the entire engineering group</span><span class="cap-question">How many projects could use this if it works?</span></div>
+    <div class="cap-pill cap-future" data-state="discover" onclick="cycleCap(this)">Azure spend justified via MACC<span class="cap-sub">credits consumed on real workloads, not idle GPUs</span><span class="cap-question">How much of your MACC budget is allocated to this project?</span></div>
+    <div class="cap-pill cap-future" data-state="discover" onclick="cycleCap(this)">Automated quality at scale<span class="cap-sub">reduce manual review — AI catches what humans used to check</span><span class="cap-question">What percentage of documents still require manual review today?</span></div>
+  </div>
+
+  <!-- Unified counter -->
+  <div class="discover-counter" id="discoverCounter"><strong>Pains:</strong> 0/13 · <strong>Capabilities:</strong> 0/6 · <strong>Future:</strong> 0/6 · <span style="color:var(--blue)">25 🎯 left to discover</span></div>
+
+</div>
+
+<!-- TALK TRACK -->
+<h2 style="margin-top:2rem;"><span class="num">5</span> Talk Track</h2>
+
+<!-- Progress bars -->
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:0.6rem; margin-bottom:0.75rem;">
+  <div class="tt-progress-row">
+    <span class="pb-label">Call flow</span>
+    <div class="pb-track"><div class="pb-fill" id="ttProgressFill" style="width: 0%;"></div></div>
+    <span class="pb-count" id="ttProgressCount">0/17</span>
+  </div>
+  <div class="tt-progress-row">
+    <span class="pb-label">Intel</span>
+    <div class="pb-track"><div class="pb-fill" id="intelFill" style="background: linear-gradient(90deg,var(--blue),var(--green)); width: 35.2941%;"></div></div>
+    <span class="pb-count" id="intelCount">6 / 17</span>
+  </div>
+</div>
+
+<!-- 2-column grid of phases -->
+<div class="tt-grid">
+
+  <!-- PHASE 1: CONTEXT & WORKFLOW -->
+  <div class="tt-phase" data-phase-idx="0">
+    <div class="tt-header bg-1"><span>Context &amp; Workflow</span><span class="tt-phase-progress">0/4</span><span class="tt-dur">10m</span></div>
+    <div class="tt-body">
+      <div class="tt-q" onclick="toggleTT(this)">Walk me through the P&amp;ID analysis pipeline end to end?</div>
+      <div class="tt-q" onclick="toggleTT(this)">How many models run on a single blueprint?</div>
+      <div class="tt-q" onclick="toggleTT(this)">What's the current throughput — documents per hour/day?</div>
+      <div class="tt-q" onclick="toggleTT(this)">Where does the Pygame rendering step fit in?</div>
+      <div class="tt-intel-label">Intel</div>
+      <div class="dz-q dz-known" onclick="toggleIntel(this)">Stack?<span class="dz-a">React → FastAPI → Azure Blob → Celery/Redis → Triton/VLM → Pygame → Results</span></div>
+      <div class="dz-q dz-known" onclick="toggleIntel(this)">Cloud?<span class="dz-a">Azure (AKS + GPU nodes), MACC-funded</span></div>
+      <div class="dz-q dz-unknown" onclick="toggleIntel(this)">Which VLM model exactly? (GPT-4V, LLaVA, custom?)</div>
+      <div class="dz-q dz-unknown" onclick="toggleIntel(this)">GPU types — A100, V100, T4?</div>
+    </div>
+  </div>
+
+  <!-- PHASE 2: PAIN & BOTTLENECKS -->
+  <div class="tt-phase" data-phase-idx="1">
+    <div class="tt-header bg-2"><span>Pain &amp; Bottlenecks</span><span class="tt-phase-progress">0/4</span><span class="tt-dur">10m</span></div>
+    <div class="tt-body">
+      <div class="tt-q" onclick="toggleTT(this)">What breaks first when you scale up volume?</div>
+      <div class="tt-q" onclick="toggleTT(this)">How do you handle failures today — retry logic?</div>
+      <div class="tt-q" onclick="toggleTT(this)">Why did Azure ML not work for you?</div>
+      <div class="tt-q" onclick="toggleTT(this)">Is GPU utilization a problem — idle or overloaded?</div>
+      <div class="tt-intel-label">Intel</div>
+      <div class="dz-q dz-known" onclick="toggleIntel(this)">Workload type?<span class="dz-a">Multi-model serving — Ray Serve, not Ray Jobs (Omar's classification)</span></div>
+      <div class="dz-q dz-unknown" onclick="toggleIntel(this)">Celery failure rate?</div>
+      <div class="dz-q dz-unknown" onclick="toggleIntel(this)">How many concurrent documents can they process?</div>
+      <div class="dz-q dz-unknown" onclick="toggleIntel(this)">Manual steps still in the pipeline?</div>
+    </div>
+  </div>
+
+  <!-- PHASE 3: IMPACT & METRICS -->
+  <div class="tt-phase" data-phase-idx="2">
+    <div class="tt-header bg-3"><span>Impact &amp; Metrics</span><span class="tt-phase-progress">0/3</span><span class="tt-dur">8m</span></div>
+    <div class="tt-body">
+      <div class="tt-q" onclick="toggleTT(this)">What happens if the 3-week deadline passes without a working POC?</div>
+      <div class="tt-q" onclick="toggleTT(this)">How many P&amp;ID projects could use this if it scales?</div>
+      <div class="tt-q" onclick="toggleTT(this)">What does success look like for the CoE this quarter?</div>
+      <div class="tt-intel-label">Intel</div>
+      <div class="dz-q dz-known" onclick="toggleIntel(this)">Timeline?<span class="dz-a">~3 weeks to show results (per Sakshi)</span></div>
+      <div class="dz-q dz-unknown" onclick="toggleIntel(this)">Volume of P&amp;ID documents per project?</div>
+      <div class="dz-q dz-unknown" onclick="toggleIntel(this)">Monthly Azure spend on this workload?</div>
+    </div>
+  </div>
+
+  <!-- PHASE 4: CHAMPION & TIMELINE -->
+  <div class="tt-phase" data-phase-idx="3">
+    <div class="tt-header bg-4"><span>Champion &amp; Buying</span><span class="tt-phase-progress">0/3</span><span class="tt-dur">7m</span></div>
+    <div class="tt-body">
+      <div class="tt-q" onclick="toggleTT(this)">Who decides on new infra for the CoE?</div>
+      <div class="tt-q" onclick="toggleTT(this)">Is Microsoft involved in the technical evaluation?</div>
+      <div class="tt-q" onclick="toggleTT(this)">Does this go through L&amp;T procurement or CoE budget?</div>
+      <div class="tt-intel-label">Intel</div>
+      <div class="dz-q dz-known" onclick="toggleIntel(this)">Champion?<span class="dz-a">Balaji — CoE Lead, owns the project</span></div>
+      <div class="dz-q dz-known" onclick="toggleIntel(this)">Microsoft role?<span class="dz-a">Sakshi brokered the intro, MACC customer</span></div>
+      <div class="dz-q dz-unknown" onclick="toggleIntel(this)">Exec above Balaji — who? What's their role?</div>
+      <div class="dz-q dz-unknown" onclick="toggleIntel(this)">Budget already allocated or needs approval?</div>
+    </div>
+  </div>
+
+  <!-- PHASE 5: CLOSE & NEXT STEPS — spans full width -->
+  <div class="tt-phase" data-phase-idx="4">
+    <div class="tt-header bg-5"><span>Close &amp; Next Steps</span><span class="tt-phase-progress">0/3</span><span class="tt-dur">5m</span></div>
+    <div class="tt-body">
+      <div class="tt-q" onclick="toggleTT(this)">Can we schedule a technical deep-dive with our SE next week?</div>
+      <div class="tt-q" onclick="toggleTT(this)">What's the smallest POC scope that proves value in 3 weeks?</div>
+      <div class="tt-q" onclick="toggleTT(this)">Who else should be in the next call?</div>
+      <div class="tt-intel-label">Intel</div>
+      <div class="dz-q dz-unknown" onclick="toggleIntel(this)">Preferred POC scope — single model or full pipeline?</div>
+      <div class="dz-q dz-unknown" onclick="toggleIntel(this)">Can they give us access to sample P&amp;ID data?</div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+/* ===== DISCOVERY SHEET (Pain + Capabilities) ===== */
+function cyclePain(el) {
+  const states = ['discover', 'confirmed', 'resolved'];
+  const current = el.getAttribute('data-state');
+  const idx = states.indexOf(current);
+  const next = states[(idx + 1) % states.length];
+  el.setAttribute('data-state', next);
+  updateDiscoveryCounter();
+}
+function cycleCap(el) {
+  const states = ['discover', 'confirmed', 'resolved'];
+  const current = el.getAttribute('data-state');
+  const idx = states.indexOf(current);
+  const next = states[(idx + 1) % states.length];
+  el.setAttribute('data-state', next);
+  updateDiscoveryCounter();
+}
+function updateDiscoveryCounter() {
+  const allItems = document.querySelectorAll('.pain-item, .cap-pill');
+  const total = allItems.length;
+  let confirmed = 0, toDiscover = 0;
+  allItems.forEach(el => {
+    const s = el.getAttribute('data-state');
+    if (s === 'confirmed' || s === 'resolved') confirmed++;
+    if (s === 'discover') toDiscover++;
+  });
+  const el = document.getElementById('discoverCounter');
+  const pains = document.querySelectorAll('.pain-item');
+  const caps = document.querySelectorAll('.cap-pill.cap-bridge');
+  const futures = document.querySelectorAll('.cap-pill.cap-future');
+  const painConf = document.querySelectorAll('.pain-item[data-state="confirmed"], .pain-item[data-state="resolved"]').length;
+  const capConf = document.querySelectorAll('.cap-pill.cap-bridge[data-state="confirmed"], .cap-pill.cap-bridge[data-state="resolved"]').length;
+  const futConf = document.querySelectorAll('.cap-pill.cap-future[data-state="confirmed"], .cap-pill.cap-future[data-state="resolved"]').length;
+  el.innerHTML = `<strong>Pains:</strong> ${painConf}/${pains.length} · <strong>Capabilities:</strong> ${capConf}/${caps.length} · <strong>Future:</strong> ${futConf}/${futures.length} · <span style="color:${toDiscover > 0 ? 'var(--blue)' : 'var(--green); font-weight:700'}">${toDiscover} 🎯 left to discover</span>`;
+}
+
+/* ===== TALK TRACK ===== */
+function toggleTT(el) {
+  el.classList.toggle('checked');
+  updateTTPhase(el.closest('.tt-phase'));
+  updateTTProgress();
+}
+function updateTTPhase(phase) {
+  const qs = phase.querySelectorAll('.tt-q');
+  const total = qs.length;
+  const done = phase.querySelectorAll('.tt-q.checked').length;
+  const progEl = phase.querySelector('.tt-phase-progress');
+  if (progEl) progEl.textContent = `${done}/${total}`;
+}
+function updateTTProgress() {
+  const allQ = document.querySelectorAll('.tt-q');
+  const total = allQ.length;
+  const done = document.querySelectorAll('.tt-q.checked').length;
+  document.getElementById('ttProgressFill').style.width = `${(done / total) * 100}%`;
+  document.getElementById('ttProgressCount').textContent = `${done}/${total}`;
+}
+
+/* ===== INTEL PILLS ===== */
+function toggleIntel(el) {
+  el.classList.toggle('dz-known');
+  el.classList.toggle('dz-unknown');
+  updateIntelBar();
+}
+function updateIntelBar() {
+  const allQ = document.querySelectorAll('.dz-q');
+  const total = allQ.length;
+  const known = document.querySelectorAll('.dz-q.dz-known').length;
+  document.getElementById('intelFill').style.width = `${(known / total) * 100}%`;
+  document.getElementById('intelCount').textContent = `${known} / ${total}`;
+}
+
+/* ===== INIT ===== */
+document.addEventListener('DOMContentLoaded', function() {
+  updateDiscoveryCounter();
+  updateIntelBar();
+  document.querySelectorAll('.tt-phase').forEach(updateTTPhase);
+  updateTTProgress();
+});
+</script>
+
+
+
+</body></html>
